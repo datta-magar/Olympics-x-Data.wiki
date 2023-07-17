@@ -4,7 +4,7 @@
 
 Build a project or application that alongside needed general functionalities must leverage data science, machine learning, data analysis, or similar technologies to enhance the Olympic experience, promote engagement, provide valuable insights, or address specific challenges related to the Olympic Games
 
-### EXPECTATIONS / POSSIBLE COMPONENTS: 
+### Expectation / possible components: 
 
 Enhancing Olympic Experience: Develop a project that enhances the experience for athletes, coaches, officials, or spectators during the Olympics. This could include innovations in event scheduling, ticketing systems, venue management, training analysis, or tools for real-time updates and communication.
 
