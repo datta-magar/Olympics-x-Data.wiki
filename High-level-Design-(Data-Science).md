@@ -1,4 +1,4 @@
-High level Design (Data Science)
+# High level Design (Data Science)
 
 1. Problem Definition: Clearly define the problem you are trying to solve or the question you are trying to answer. This involves understanding the business problem, the available data, and the desired outcome.
 
